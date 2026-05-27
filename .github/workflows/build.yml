@@ -16,7 +16,7 @@ jobs:
       - name: Checkout 
         uses: actions/checkout@v3
       - name: Build & Package
-        uses: Zeugwerk/zkbuild-action@v1.11.112
+        uses: Zeugwerk/zkbuild-action@main
         with:
           workspace: "MyApplication"
           username: ${{ secrets.ACTIONS_ZGWK_USERNAME }}
