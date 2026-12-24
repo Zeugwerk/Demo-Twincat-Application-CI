@@ -33,7 +33,7 @@ jobs:
       - name: Publish Unit Test Results
         uses: EnricoMi/publish-unit-test-result-action@v2
         with:
-          files: archive/tests/**/TcUnit_xUnit_results.xml
+          files: test-results/TcUnit_xUnit_results.xml
       - name: Publish Checkstyle Report
         uses: jwgmeligmeyling/checkstyle-github-action@a12be500c097a5cedab881d4785ef9b4a4d3ee6a
         with:
