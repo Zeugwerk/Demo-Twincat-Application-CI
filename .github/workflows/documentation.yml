@@ -18,6 +18,6 @@ jobs:
         with:
           username: ${{ secrets.ACTIONS_ZGWK_USERNAME }}
           password: ${{ secrets.ACTIONS_ZGWK_PASSWORD }}
-          filepath: MyApplication/MyApplication/MyApplication.plcproj
+          filepath: MyApplication/MyApplication.plcproj
           working-directory: "MyApplication"
           doc-folder: "../doc"
