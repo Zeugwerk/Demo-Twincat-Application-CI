@@ -17,6 +17,7 @@ THEN
   _firstCycle := FALSE;
   _message := CONCAT(CONCAT('Application using variant ', _variant), ' started');
   _pushover.SendMessageAsync('MyApplication', _message);
+  _notDeclared := 1;
 END_IF
 
 _pushover.Cyclic();]]></ST>
